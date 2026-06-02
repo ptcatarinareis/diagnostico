@@ -240,7 +240,7 @@
 <body>
   <main class="page">
 
-    <span class="tag">Catarina · Personal Trainer Holística</span>
+    <span class="tag">Catarina Reis · Personal Trainer Holística</span>
 
     <h1 class="hero-title">
       O Diagnóstico<br>
@@ -338,10 +338,21 @@
 
     <div class="price-block">
       <span class="price-label">Investimento</span>
-      <div class="price">€ 11</div>
+      <div class="price">€ 22</div>
       <p class="price-note">Pagamento único · Entrega por email</p>
-      <a href="#" class="cta">Quero o meu diagnóstico</a>
+      <a href="https://buy.stripe.com/4gM3cw3Qd1On0qO1HL2cg04" class="cta" target="_blank">Quero o meu diagnóstico</a>
       <p class="cta-note">Após o pagamento, recebes o questionário na página de checkout.</p>
+    </div>
+
+    <div class="price-block" style="margin-top: 1.5rem;">
+      <span class="price-label">Investimento VIP</span>
+      <div class="price">€ 88</div>
+      <p class="price-note">Sessão de Desbloqueio · 1 hora · Google Meet</p>
+      <p style="font-size: 13px; color: #555; line-height: 1.75; margin-bottom: 1.5rem;">
+        Depois do diagnóstico, tens a opção de trabalhar o padrão identificado em sessão comigo.
+      </p>
+      <a href="https://buy.stripe.com/7sYeVe9ax0Kj8Xkbil2cg01" class="cta" target="_blank">Quero a sessão de desbloqueio</a>
+      <p class="cta-note">Após o pagamento, recebes o link de agendamento por email.</p>
     </div>
 
     <div class="divider"></div>
@@ -362,13 +373,26 @@
         <p class="faq-a">Completamente. Não recebes um plano alimentar nem um programa. Recebes clareza sobre o que está a bloquear, que é o que nenhum plano consegue dar-te.</p>
       </div>
       <div class="faq-item">
-        <p class="faq-q">E depois?</p>
-        <p class="faq-a">A leitura inclui orientação sobre o próximo passo. Para quem quiser aprofundar, existe a possibilidade de continuar em acompanhamento 1:1.</p>
+        <p class="faq-q">Qual é a vantagem do Investimento VIP?</p>
+        <p class="faq-a">O diagnóstico dá-te clareza. A sessão de desbloqueio transforma essa clareza em movimento. Trabalhamos juntas, ao vivo, o padrão específico identificado na tua leitura. Porque ver o padrão é o primeiro passo. Libertá-lo é o seguinte.</p>
+      </div>
+    </div>
+
+    <div style="margin: 3rem 0 2rem; text-align: center;">
+      <p style="font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 300; line-height: 1.8; color: #888; margin-bottom: 0.25rem; letter-spacing: 0.04em;">
+        Não estás aqui por acaso.
+      </p>
+      <p style="font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 300; line-height: 1.8; color: #888; margin-bottom: 2rem; letter-spacing: 0.04em;">
+        A tua alma já escolheu. Só falta decidires se é agora ou depois.
+      </p>
+      <div style="display: flex; flex-direction: column; gap: 12px;">
+        <a href="https://buy.stripe.com/4gM3cw3Qd1On0qO1HL2cg04" class="cta" target="_blank">Leitura · 22€</a>
+        <a href="https://buy.stripe.com/7sYeVe9ax0Kj8Xkbil2cg01" class="cta" target="_blank" style="background: transparent; color: #1a1a1a; border: 0.5px solid #1a1a1a;">Leitura + Sessão Desbloqueio · 88€</a>
       </div>
     </div>
 
     <footer>
-      © 2026 · PT Holística · Todos os direitos reservados
+      © 2026 · Catarina Reis PT Holística · Todos os direitos reservados
     </footer>
 
   </main>
